@@ -1,0 +1,19 @@
+{
+  "envId": "mangoyi-web-4grynvqqb30c25b3",
+  "framework": {
+    "plugins": {
+      "client": {
+        "use": "@cloudbase/framework-plugin-next",
+        "inputs": {
+          "entry": "./",
+          "path": "/",
+          "name": "lingguang-next",
+          "buildCommand": "npm run build",
+          "installCommand": "npm install",
+          "runtime": "Nodejs12.16"
+        }
+      }
+    },
+    "name": "lingguang-next"
+  }
+}
